@@ -1,5 +1,5 @@
 {
-  "name": "mcp-wordcounter",
+  "name": "@iflow-mcp/mcp-wordcounter",
   "version": "0.1.0",
   "description": "A Model Context Protocol server for analyzing text documents with word and character counting capabilities",
   "type": "module",
